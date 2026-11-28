@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ydvaakash2211-tech.github.io/Website.github.io/sitemap.xml
