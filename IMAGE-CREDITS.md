@@ -6,8 +6,8 @@ To finish image management: open each source on unsplash.com, confirm the photo 
 
 | Slot | Local file expected | Remote source | Status / photographer |
 |---|---|---|---|
-| hero-hospital-entrance | images/hero-hospital-entrance.jpg | Unsplash photo-1586773860418-d37222d8fce3 | Not yet downloaded; photographer to be recorded |
-| doctor-camilleri | images/doctor-camilleri.jpg | Unsplash photo-1559839734-2b71ea197ec2 | Not yet downloaded; photographer to be recorded |
+| hero-hospital-entrance | images/hero-hospital-entrance.jpg |[ Unsplash ](https://images.unsplash.com/)photo-1586773860418-d37222d8fce3 | Not yet downloaded; photographer to be recorded |
+| doctor-camilleri | images/doctor-camilleri.jpg |[ Unsplash ](https://images.unsplash.com/)photo-1559839734-2b71ea197ec2 | Not yet downloaded; photographer to be recorded |
 | doctor-borg | images/doctor-borg.jpg | Unsplash photo-1612349317150-e413f6a5b16d | Not yet downloaded; photographer to be recorded |
 | doctor-vella | images/doctor-vella.jpg | Unsplash photo-1594824476967-48c8b964273f | Not yet downloaded; photographer to be recorded |
 | doctor-farrugia | images/doctor-farrugia.jpg | Unsplash photo-1576091160399-112ba8d25d1d | Not yet downloaded; photographer to be recorded |
